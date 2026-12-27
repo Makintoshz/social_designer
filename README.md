@@ -1,11 +1,13 @@
 <h1 align="center">Social Designer</h1>
 
+العربية: [README.ar.md](README.ar.md).
+
 <p align="center">
 A skill for Claude Code and Codex that designs Arabic social media posts. Write what you want in a line or two, and you get a finished PNG with correct Arabic text, plus a prompt for Nano Banana or ChatGPT Images.
 </p>
 
 <p align="center">
-<a href="#examples">Examples</a> · <a href="#the-library-and-the-editor">The library and the editor</a> · <a href="#installation">Installation</a> · <a href="#usage">Usage</a> · <a href="README.ar.md"><b>العربية</b></a>
+<a href="#examples">Examples</a> · <a href="#the-library-and-the-editor">The library and the editor</a> · <a href="#installation">Installation</a> · <a href="#usage">Usage</a>
 </p>
 
 <p align="center">

@@ -1,11 +1,13 @@
 <h1 align="center">مصمم السوشيال<br>Social Designer</h1>
 
+English: [README.md](README.md).
+
 <p align="center">
 مهارة لـ Claude Code و Codex تصمم لك بوستات سوشيال ميديا بالعربي. اكتب طلبك بسطر أو سطرين، ويطلع لك PNG جاهز ونصه العربي صحيح، ومعاه برومبت لـ Nano Banana أو ChatGPT Images.
 </p>
 
 <p align="center">
-<a href="#أمثلة">أمثلة</a> · <a href="#المكتبة-والمحرر">المكتبة والمحرر</a> · <a href="#التثبيت">التثبيت</a> · <a href="#التشغيل">التشغيل</a> · <a href="README.md"><b>English</b></a>
+<a href="#أمثلة">أمثلة</a> · <a href="#المكتبة-والمحرر">المكتبة والمحرر</a> · <a href="#التثبيت">التثبيت</a> · <a href="#التشغيل">التشغيل</a>
 </p>
 
 <p align="center">
