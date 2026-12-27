@@ -23,6 +23,34 @@ The agent planned the layouts, drew everything with code and refined it over a f
 
 [From a request to a design](#from-a-request-to-a-design) · [Offers and openings](#offers-and-openings) · [Cafés and restaurants](#cafés-and-restaurants) · [Salons and barbers](#salons-and-barbers) · [Launches and invitations](#launches-and-invitations) · [Homes, travel and school](#homes-travel-and-school) · [Greetings](#greetings) · [News, quotes and tips](#news-quotes-and-tips) · [Law in simple words](#law-in-simple-words) · [A service explained](#a-service-explained) · [Health and quiet](#health-and-quiet) · [For children](#for-children) · [Campaigns and good causes](#campaigns-and-good-causes) · [Stories](#stories) · [Carousels](#carousels) · [Thumbnails, headers and website pictures](#thumbnails-headers-and-website-pictures) · [One picture, four sizes](#one-picture-four-sizes)
 
+<table>
+<tr>
+<td align="center"><a href="images/kuwait-day.jpg"><img src="images/thumbs/kuwait-day.webp" alt="A day in Kuwait, four pictures (أفق)" width="100%"></a></td>
+</tr>
+<tr>
+<td valign="top"><b>A day in Kuwait</b><br>Morning in the old market, noon at the harbor, afternoon at the Towers, night in the desert</td>
+</tr>
+</table>
+
+<details>
+<summary><b>The request, the idea, and what you can change</b></summary>
+<br>
+<table>
+<tr>
+<td width="20%" valign="top"><img src="images/thumbs/kuwait-day.webp" alt="" width="100%"></td>
+<td>
+<p><b>A day in Kuwait, four pictures (أفق)</b></p>
+<p dir="rtl">كاروسيل 4 صور لمجلة أفق: يوم في الكويت، الصبح ريوق في المباركية، الظهر أبوام وبحر أزرق، العصر تمشية عند الأبراج، الليل قعدة في البر</p>
+<p><i>A carousel of 4 pictures for Ofuq magazine: a day in Kuwait. Morning: breakfast in Mubarakiya. Noon: dhows and blue sea. Afternoon: a walk at the Towers. Night: around the fire in the desert.</i></p>
+<p><b>The idea:</b> One long picture and four hours of light: you swipe from sunrise in the old market to the stars of the desert, and the picture never stops at an edge.</p>
+<p><b>In the library:</b> number 154–157, four squares, 1080×1080 each. You can change all thirteen texts.</p>
+</td>
+</tr>
+</table>
+</details>
+
+---
+
 ### From a request to a design
 
 <table>
@@ -1064,15 +1092,6 @@ Write the points in order, and every point gets its own picture.
 </tr>
 </table>
 
-<table>
-<tr>
-<td align="center"><a href="images/kuwait-day.jpg"><img src="images/thumbs/kuwait-day.webp" alt="A day in Kuwait, four pictures (أفق)" width="100%"></a></td>
-</tr>
-<tr>
-<td valign="top"><b>A day in Kuwait</b><br>Morning in the old market, noon at the harbor, afternoon at the Towers, night in the desert</td>
-</tr>
-</table>
-
 <details>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
@@ -1085,16 +1104,6 @@ Write the points in order, and every point gets its own picture.
 <p><i>A carousel of 4 pictures: 4 tips to protect your account: turn on two-step verification, use a strong and different password, do not open unknown links, keep your device updated.</i></p>
 <p><b>The idea:</b> One orange ribbon runs through the four pictures and joins exactly at their edges, so people keep swiping. Each tip has one object that explains it: a lock with two keyholes, a key whose teeth are all different, a hook that holds a link, and a phone with an update arrow.</p>
 <p><b>In the library:</b> number 105–108, four squares, 1080×1080 each. You can change all the texts of the four pictures.</p>
-</td>
-</tr>
-<tr>
-<td width="20%" valign="top"><img src="images/thumbs/kuwait-day.webp" alt="" width="100%"></td>
-<td>
-<p><b>A day in Kuwait, four pictures (أفق)</b></p>
-<p dir="rtl">كاروسيل 4 صور لمجلة أفق: يوم في الكويت، الصبح ريوق في المباركية، الظهر أبوام وبحر أزرق، العصر تمشية عند الأبراج، الليل قعدة في البر</p>
-<p><i>A carousel of 4 pictures for Ofuq magazine: a day in Kuwait. Morning: breakfast in Mubarakiya. Noon: dhows and blue sea. Afternoon: a walk at the Towers. Night: around the fire in the desert.</i></p>
-<p><b>The idea:</b> One long picture and four hours of light: you swipe from sunrise in the old market to the stars of the desert, and the picture never stops at an edge.</p>
-<p><b>In the library:</b> number 154–157, four squares, 1080×1080 each. You can change all thirteen texts.</p>
 </td>
 </tr>
 </table>
