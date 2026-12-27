@@ -1,0 +1,21 @@
+{
+  "name": "wateera",
+  "name_ar": "وتيرة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#173E32",
+    "accent": "#CAD9BA",
+    "bg": "#F5F0E5"
+  },
+  "fonts": {
+    "display": [
+      "Cairo"
+    ],
+    "text": [
+      "Amiri"
+    ]
+  },
+  "signature": "أسلوب حياة هادئ: أخضر صنوبر، ورق عاجي، خط عربي ومساحات مريحة.",
+  "handles": {},
+  "notes": "هوية نموذجية للمكتبة؛ غيّر الاسم وبيانات العميل عند الاستخدام."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "usul",
+  "name_ar": "أصول",
+  "kind": "concept",
+  "colors": {"primary":"#103F37","accent":"#BFD8BC","bg":"#F0F1E9","muted":"#68776F"},
+  "fonts": {"display":["Alexandria"],"text":["Cairo","Readex Pro"]},
+  "signature":"تطبيق مكتب محاماة: أخضر عميق ونعناعي وحجري، علامة معمارية وشاشات تنظيم القضايا والتواصل والملفات.",
+  "handles": {},
+  "notes":"هوية نموذجية وليست مكتبًا حقيقيًا؛ محتوى التطبيق توضيحي قابل للتعديل."
+}

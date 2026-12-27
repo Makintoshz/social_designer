@@ -1,0 +1,34 @@
+{
+  "name": "Client Name",
+  "name_ar": "اسم الزبون",
+  "logo": "client-name-logo.png",
+  "logo_on_dark": "client-name-logo-white.png",
+  "colors": {
+    "primary": "#123456",
+    "primary_dark": "#0A1A2A",
+    "accent": "#E0A030",
+    "bg": "#FFFFFF",
+    "surface": "#F4F4F4",
+    "ink": "#111111",
+    "muted": "#666666"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ],
+    "decorative": [
+      "Aref Ruqaa"
+    ]
+  },
+  "handles": {
+    "x": "",
+    "instagram": "",
+    "whatsapp": "",
+    "website": ""
+  },
+  "signature": "اكتب هنا العنصر الثابت اللي يتكرر في كل تصاميم هذا الزبون",
+  "styles": ""
+}

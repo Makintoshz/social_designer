@@ -1,0 +1,21 @@
+{
+  "name": "wasl",
+  "name_ar": "وصل",
+  "kind": "concept",
+  "colors": {
+    "primary": "#352540",
+    "accent": "#EBAE88",
+    "bg": "#E6DDF0"
+  },
+  "fonts": {
+    "display": [
+      "Cairo"
+    ],
+    "text": [
+      "Amiri"
+    ]
+  },
+  "signature": "دعوات ولقاءات: بنفسجي داكن وخوخي، أقواس وتوزيعات هادئة.",
+  "handles": {},
+  "notes": "هوية نموذجية للمكتبة؛ غيّر الاسم وبيانات العميل عند الاستخدام."
+}

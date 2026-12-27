@@ -1,0 +1,22 @@
+{
+  "name": "mayl",
+  "name_ar": "ميل",
+  "kind": "concept",
+  "colors": {
+    "primary": "#1C3028",
+    "bg": "#F0ECDD",
+    "accent": "#DCE562"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "إنارة منحوتة، فراغ تحريري وأخضر عميق.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

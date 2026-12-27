@@ -1,0 +1,23 @@
+{
+  "name": "miraa",
+  "name_ar": "مرآة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#49382E",
+    "accent": "#BDA78B",
+    "bg": "#EEE6DC"
+  },
+  "fonts": {
+    "display": [
+      "Readex Pro",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "صالون معماري وشامبانيا هادئ وعنوان عربي واسع.",
+  "handles": {},
+  "notes": "هوية خيالية للتصاميم التجريبية، دون معلومات تجارية أو اتصال حقيقية.",
+  "updated": "2026-10-18"
+}

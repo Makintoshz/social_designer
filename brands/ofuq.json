@@ -1,0 +1,21 @@
+{
+  "name": "ofuq",
+  "name_ar": "أفق",
+  "kind": "concept",
+  "colors": {
+    "primary": "#192857",
+    "accent": "#C3B9F7",
+    "bg": "#F6F2EB"
+  },
+  "fonts": {
+    "display": [
+      "Cairo"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "سفر واكتشاف: قصاصات تحريرية وتفاصيل وثائق وشرائط هادئة.",
+  "handles": {},
+  "notes": "هوية نموذجية للمكتبة؛ غيّر الاسم وبيانات العميل عند الاستخدام."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "mina",
+  "name_ar": "مينا",
+  "kind": "concept",
+  "colors": {
+    "primary": "#0D3C50",
+    "primary_dark": "#072633",
+    "accent": "#F29F3D",
+    "bg": "#EDF2EE",
+    "ink": "#0D2B38"
+  },
+  "fonts": {
+    "display": [
+      "Cairo"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "سمك طازج: ثلج وورق جرايد وكحلي بحري.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

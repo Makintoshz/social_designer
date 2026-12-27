@@ -1,0 +1,23 @@
+{
+  "name": "lamsa",
+  "name_ar": "لمسة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#6A3543",
+    "accent": "#C99B77",
+    "bg": "#F5EDE6"
+  },
+  "fonts": {
+    "display": [
+      "Readex Pro",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "بورتريه مكياج دافئ وتوقيع خمري على ورق عاجي وردي.",
+  "handles": {},
+  "notes": "هوية خيالية للتصاميم التجريبية، دون معلومات تجارية أو اتصال حقيقية.",
+  "updated": "2026-10-18"
+}

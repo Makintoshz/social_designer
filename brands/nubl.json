@@ -1,0 +1,22 @@
+{
+  "name": "nubl",
+  "name_ar": "نُبل",
+  "kind": "concept",
+  "colors": {
+    "primary": "#30463E",
+    "accent": "#D5C9AF",
+    "bg": "#F3F0E7"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "هوية تحريرية ورقية؛ عنوان أميري وصورة أدوات العناية.",
+  "handles": {},
+  "notes": "هوية خيالية للتصاميم التجريبية، دون معلومات تجارية أو اتصال حقيقية."
+}

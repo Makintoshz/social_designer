@@ -1,0 +1,21 @@
+{
+  "name": "shadha",
+  "name_ar": "شذا",
+  "kind": "concept",
+  "colors": {
+    "primary": "#006A85",
+    "bg": "#FFF7DF",
+    "accent": "#D7B45F"
+  },
+  "fonts": {
+    "display": [
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "فوتوغرافيا أزهار، زجاج مرسوم وكتابة عربية حرة.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

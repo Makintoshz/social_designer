@@ -1,0 +1,21 @@
+{
+  "name": "sanad",
+  "name_ar": "سند",
+  "kind": "concept",
+  "colors": {
+    "primary": "#073B40",
+    "accent": "#BD9466",
+    "bg": "#EFEFDF"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Tajawal"
+    ]
+  },
+  "signature": "ملف مهني ولقاءات: تركواز داكن وبرونزي، خطوط دقيقة وشبكة قوية.",
+  "handles": {},
+  "notes": "هوية نموذجية للمكتبة؛ غيّر الاسم وبيانات العميل عند الاستخدام."
+}

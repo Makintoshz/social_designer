@@ -1,0 +1,23 @@
+{
+  "name": "shahd",
+  "name_ar": "شهد",
+  "kind": "concept",
+  "colors": {
+    "primary": "#5C2F0B",
+    "primary_dark": "#351A05",
+    "accent": "#F6A61F",
+    "bg": "#FFF5DE",
+    "ink": "#3A1D07"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "متجر عسل: خلايا سداسية، كل خلية منتج.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

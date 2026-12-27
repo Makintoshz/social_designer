@@ -1,0 +1,23 @@
+{
+  "name": "tabkha",
+  "name_ar": "طبخة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#7B1E12",
+    "primary_dark": "#4A0F08",
+    "accent": "#FFC63A",
+    "bg": "#FFF1D8",
+    "ink": "#2C100A"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "قناة طبخ: القدر من فوق، والكلام كبير وقليل.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

@@ -1,0 +1,21 @@
+{
+  "name": "masaha",
+  "name_ar": "مساحة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#264DF2",
+    "accent": "#F27645",
+    "bg": "#ECEDE7"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Tajawal"
+    ]
+  },
+  "signature": "مجلة مدينة: أزرق واضح، مساحات معمارية وخطوط عريضة مع صور ممتدة.",
+  "handles": {},
+  "notes": "هوية نموذجية للمكتبة؛ غيّر الاسم وبيانات العميل عند الاستخدام."
+}

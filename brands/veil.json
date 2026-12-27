@@ -1,0 +1,23 @@
+{
+  "name": "veil",
+  "name_ar": "ستار",
+  "kind": "concept",
+  "colors": {
+    "primary": "#49382E",
+    "accent": "#BDA78B",
+    "bg": "#F8F3EB"
+  },
+  "fonts": {
+    "display": [
+      "Readex Pro",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "عرائس بتصوير دافئ وورق عاجي وعنوان عربي كامل.",
+  "handles": {},
+  "notes": "هوية خيالية للتصاميم التجريبية دون بيانات تجارية أو اتصال مفترضة.",
+  "updated": "2026-10-18"
+}

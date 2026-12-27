@@ -1,0 +1,23 @@
+{
+  "name": "nada",
+  "name_ar": "ندى",
+  "kind": "concept",
+  "colors": {
+    "primary": "#465147",
+    "accent": "#A3AB94",
+    "bg": "#EDF0E8"
+  },
+  "fonts": {
+    "display": [
+      "Readex Pro",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "صورة عناية مستطيلة وعنوان عربي واضح على مريمي فاتح.",
+  "handles": {},
+  "notes": "هوية خيالية تجريبية دون بيانات تجارية أو اتصال حقيقية.",
+  "updated": "2026-10-18"
+}

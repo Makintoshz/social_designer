@@ -1,0 +1,23 @@
+{
+  "name": "rasma",
+  "name_ar": "رسمة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#6A3543",
+    "accent": "#DDBFB7",
+    "bg": "#F3E8E4"
+  },
+  "fonts": {
+    "display": [
+      "Readex Pro",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "حجز أنيق بزهرة وساتان وردي وتصوير طبيعي.",
+  "handles": {},
+  "notes": "هوية خيالية تجريبية دون بيانات تجارية أو اتصال حقيقية.",
+  "updated": "2026-10-18"
+}

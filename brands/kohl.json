@@ -1,0 +1,23 @@
+{
+  "name": "kohl",
+  "name_ar": "كحل",
+  "kind": "concept",
+  "colors": {
+    "primary": "#6A3543",
+    "accent": "#E6C6C1",
+    "bg": "#F8F3EB"
+  },
+  "fonts": {
+    "display": [
+      "Readex Pro",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "مكياج طبيعي بتصوير دافئ وشريط خمري هادئ.",
+  "handles": {},
+  "notes": "هوية خيالية للتصاميم التجريبية دون بيانات تجارية أو اتصال مفترضة.",
+  "updated": "2026-10-18"
+}

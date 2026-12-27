@@ -1,0 +1,23 @@
+{
+  "name": "riyoug",
+  "name_ar": "ريوق",
+  "kind": "concept",
+  "colors": {
+    "primary": "#1F5A49",
+    "primary_dark": "#123A2F",
+    "accent": "#F2B13C",
+    "bg": "#FFF5E1",
+    "ink": "#24312B"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "ريوق كويتي: صينية من فوق، وكل صحن وعليه اسمه.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

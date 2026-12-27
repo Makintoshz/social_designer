@@ -1,0 +1,23 @@
+{
+  "name": "qattu",
+  "name_ar": "قطو",
+  "kind": "concept",
+  "colors": {
+    "primary": "#33294A",
+    "primary_dark": "#221A35",
+    "accent": "#FF9A4D",
+    "bg": "#FFE8D2",
+    "ink": "#33294A"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "تبنّي قطاوة: كرتون بني وقطو يطل منه.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

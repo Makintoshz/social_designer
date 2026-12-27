@@ -1,0 +1,14 @@
+{
+  "name": "social-designer",
+  "version": "1.0.0",
+  "description": "Arabic social media designs from a short request: a skill for Claude Code and Codex, with an offline library and editor.",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "repository": "github:Makintoshz/social_designer",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}

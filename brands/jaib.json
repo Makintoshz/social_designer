@@ -1,0 +1,23 @@
+{
+  "name": "jaib",
+  "name_ar": "مخباة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#4130D8",
+    "primary_dark": "#1D1470",
+    "accent": "#BDF26D",
+    "bg": "#F2F1FD",
+    "ink": "#1B1547"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "محفظة بالتلفون: بنفسجي كهربائي وليموني، والورق يصير أرقام.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

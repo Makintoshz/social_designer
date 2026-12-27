@@ -1,0 +1,23 @@
+{
+  "name": "khusla",
+  "name_ar": "خُصلة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#65464D",
+    "accent": "#C1A8A6",
+    "bg": "#F5EEEA"
+  },
+  "fonts": {
+    "display": [
+      "Readex Pro",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "صورة عناية بالشعر وعنوان عربي واسع بألوان وردية هادئة.",
+  "handles": {},
+  "notes": "هوية خيالية للتصاميم التجريبية، دون معلومات تجارية أو اتصال حقيقية.",
+  "updated": "2026-10-18"
+}

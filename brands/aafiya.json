@@ -1,0 +1,23 @@
+{
+  "name": "aafiya",
+  "name_ar": "بخير",
+  "kind": "concept",
+  "colors": {
+    "primary": "#17485A",
+    "primary_dark": "#0F2F3E",
+    "accent": "#FFB08A",
+    "bg": "#F3F1E8",
+    "ink": "#17323D"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "نصايح صحية بسيطة: ألوان ساعات اليوم، ومشهد واحد يشرح النصيحة.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

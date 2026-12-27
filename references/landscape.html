@@ -1,0 +1,22 @@
+<style>
+/* Style أ for landscape sizes: headers, covers, thumbnails, link previews. Every landscape canvas is 80rem high, so this
+   one layout fits x, wide, og, banner, 1584x396 and 1280x720, and 851x315 with the extra line in SKILL.md B3. Change the text, the photo (path relative to your
+   HTML file) and object-position; for a thumbnail make the headline much bigger. For another brand,
+   change #FFB15C to a lighter tint of its accent and leave out the square next to the name (it is Q8LiNe's mark). */
+body{background:var(--primary-dark)}
+.photo{position:absolute;inset:0 66rem 0 0;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.edge{position:absolute;inset:0 0 0 auto;width:88rem;background:var(--accent);clip-path:polygon(16rem 0,20rem 0,4rem 100%,0 100%)}
+.slab{position:absolute;inset:0 0 0 auto;width:86rem;clip-path:polygon(16rem 0,100% 0,100% 100%,0 100%);
+  background:linear-gradient(160deg,var(--primary) 0%,var(--primary-dark) 130%)}
+.txt{position:absolute;z-index:3;right:6rem;top:18rem;width:60rem;color:#fff;display:flex;flex-direction:column;align-items:flex-start;gap:2.4rem}
+.pill{background:var(--accent);color:#fff;font:800 2.8rem/1.4 var(--f-display);padding:.8rem 2.4rem;border-radius:5rem}
+.h{width:100%;font-family:var(--f-display);font-weight:900;font-size:9rem;line-height:1.15;max-height:21.5rem}
+.h b{color:#FFB15C} /* the accent, lighter, for text on the dark panel */
+.sub{font-size:3.2rem;line-height:1.5;color:rgba(255,255,255,.88)}
+.name{position:absolute;z-index:3;right:6rem;top:10rem;display:flex;align-items:center;gap:1.4rem;color:#fff;font:900 3.6rem/1.2 var(--f-display)}
+.name i{width:4rem;height:4rem;background:var(--accent);transform:rotate(-8deg);border-radius:.6rem}
+</style>
+<div class="photo"><img src="photo.jpg"></div><div class="slab"></div><div class="edge"></div>
+<div class="txt"><div class="pill">خدمة جديدة</div><div class="h" data-fit data-lines="2">موقعك جاهز<br><b>خلال 48 ساعة</b></div><div class="sub">تصميم احترافي + استضافة + دومين</div></div>
+<div class="name"><i></i>{{name}}</div>

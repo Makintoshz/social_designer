@@ -1,0 +1,23 @@
+{
+  "name": "forn",
+  "name_ar": "فرن",
+  "kind": "concept",
+  "colors": {
+    "primary": "#B3261E",
+    "primary_dark": "#7A1410",
+    "accent": "#F4B23C",
+    "bg": "#FFF0D9",
+    "ink": "#2B1711"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "بيتزا: أحمر طماط وخشب فرن، والبيتزا نفسها تشرح الكلام.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

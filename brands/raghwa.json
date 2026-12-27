@@ -1,0 +1,23 @@
+{
+  "name": "raghwa",
+  "name_ar": "رغوة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#0A4C8C",
+    "primary_dark": "#062B52",
+    "accent": "#58C7F3",
+    "bg": "#EAF6FC",
+    "ink": "#0B2A45"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "غسيل سيارات متنقل: أزرق لامع ورغوة بيضا، والنظيف يبين جنب المغبّر.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

@@ -1,0 +1,21 @@
+{
+  "name": "madar",
+  "name_ar": "مدار",
+  "kind": "concept",
+  "colors": {
+    "primary": "#101714",
+    "accent": "#DDF65A",
+    "bg": "#F6F5EF"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Tajawal"
+    ]
+  },
+  "signature": "تحرير رياضي جريء: خط كبير، صور بزوايا حادة، مساحات داكنة ولمسة ليمونية.",
+  "handles": {},
+  "notes": "هوية نموذجية للمكتبة؛ غيّر الاسم وبيانات العميل عند الاستخدام."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "diwaniya",
+  "name_ar": "ديوانية",
+  "kind": "concept",
+  "colors": {
+    "primary": "#6A1B1E",
+    "primary_dark": "#3E0E10",
+    "accent": "#F0BE4C",
+    "bg": "#F6EAD6",
+    "ink": "#2E1413"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "قهوة وقعدة: سدو أحمر وأسود وأبيض، ومساند ودلة.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "raghif",
+  "name_ar": "رغيف",
+  "kind": "concept",
+  "colors": {
+    "primary": "#7C3F13",
+    "primary_dark": "#4A230A",
+    "accent": "#F7B554",
+    "bg": "#FFF2DC",
+    "ink": "#3D1F0B"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "مخبز: الخبز شمس الصبح، وأصفر فجر وبني قشرة.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

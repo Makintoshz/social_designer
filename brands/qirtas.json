@@ -1,0 +1,23 @@
+{
+  "name": "qirtas",
+  "name_ar": "قرطاس",
+  "kind": "concept",
+  "colors": {
+    "primary": "#13375E",
+    "primary_dark": "#0B2442",
+    "accent": "#F7B52B",
+    "bg": "#FFF6E6",
+    "ink": "#13294A"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "قرطاسية: أقلام خشب ملونة تبني معالم الكويت.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

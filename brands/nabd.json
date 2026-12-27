@@ -1,0 +1,10 @@
+{
+  "name": "nabd",
+  "name_ar": "نبض",
+  "kind": "concept",
+  "colors": {"primary":"#181D20","accent":"#D5F85D","secondary":"#CEC0F4","bg":"#F5F6F0","muted":"#A3AAA5"},
+  "fonts": {"display":["Alexandria"],"text":["Cairo"]},
+  "signature": "تطبيق نشاط بحبر فحمي، ليموني وليلكي، موجة حركة وخطوط مسار رياضي، وواجهات داكنة هادئة.",
+  "handles": {},
+  "notes": "هوية افتراضية لعرض تطبيق نشاط. لا تتضمن بيانات صحية أو نتائج أو قياسات مستخدمين."
+}

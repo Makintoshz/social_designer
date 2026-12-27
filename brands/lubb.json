@@ -1,0 +1,21 @@
+{
+  "name": "lubb",
+  "name_ar": "لُبّ",
+  "kind": "concept",
+  "colors": {
+    "primary": "#EE482E",
+    "bg": "#FFF2D7",
+    "accent": "#211B17"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "كولاج برغر، لون طماطم، ورقة ممزقة وصورة كبيرة.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

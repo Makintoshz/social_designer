@@ -1,0 +1,23 @@
+{
+  "name": "taif",
+  "name_ar": "طيف",
+  "kind": "concept",
+  "colors": {
+    "primary": "#49382E",
+    "accent": "#C9B49B",
+    "bg": "#F8F3EB"
+  },
+  "fonts": {
+    "display": [
+      "Readex Pro",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "تموجات شعر بنية وبطاقة عاجية واسعة.",
+  "handles": {},
+  "notes": "هوية خيالية تجريبية دون بيانات تجارية أو اتصال حقيقية.",
+  "updated": "2026-10-18"
+}

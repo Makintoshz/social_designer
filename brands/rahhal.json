@@ -1,0 +1,23 @@
+{
+  "name": "rahhal",
+  "name_ar": "رحّال",
+  "kind": "concept",
+  "colors": {
+    "primary": "#125169",
+    "primary_dark": "#0A3444",
+    "accent": "#FF8648",
+    "bg": "#FFF3E2",
+    "ink": "#123643"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "سفر: كل وجهة عالم صغير داخل شنطة أو شباك طيارة.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

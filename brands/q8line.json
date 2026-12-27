@@ -1,0 +1,37 @@
+{
+  "name": "Q8LiNe",
+  "name_ar": "كويت لاين",
+  "logo": "",
+  "logo_on_dark": "",
+  "colors": {
+    "primary": "#0A66D1",
+    "primary_dark": "#0B1F3A",
+    "accent": "#F28C1B",
+    "bg": "#FFFFFF",
+    "surface": "#F2F5FA",
+    "ink": "#0E1A2B",
+    "muted": "#5B6B82"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria",
+      "Cairo"
+    ],
+    "text": [
+      "Readex Pro",
+      "Tajawal"
+    ],
+    "decorative": [
+      "Aref Ruqaa",
+      "Amiri"
+    ]
+  },
+  "handles": {
+    "x": "Q8LiNeNet",
+    "instagram": "",
+    "whatsapp": "",
+    "website": "q8line.net"
+  },
+  "signature": "الاسم «كويت لاين» مكتوب بخط Alexandria وزن 900 + مربع برتقالي صغير مائل (بدون الشعار القديم). الأزرق للمساحات الكبيرة، والبرتقالي للتأكيد فقط: كلمة، خط حافة، شارة.",
+  "styles": "أ: الحافة المائلة | ب: الإطار | ج: العمود"
+}

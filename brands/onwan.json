@@ -1,0 +1,21 @@
+{
+  "name": "onwan",
+  "name_ar": "عنوان",
+  "kind": "concept",
+  "colors": {
+    "primary": "#A9452F",
+    "accent": "#332D2A",
+    "bg": "#F0E5D5"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Tajawal"
+    ]
+  },
+  "signature": "عمارة وعقار: طيني وورق دافئ، شبكات معمارية وتفاصيل خطية.",
+  "handles": {},
+  "notes": "هوية نموذجية للمكتبة؛ غيّر الاسم وبيانات العميل عند الاستخدام."
+}

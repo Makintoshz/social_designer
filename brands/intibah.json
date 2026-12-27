@@ -1,0 +1,23 @@
+{
+  "name": "intibah",
+  "name_ar": "انتبه",
+  "kind": "concept",
+  "colors": {
+    "primary": "#191B1E",
+    "primary_dark": "#0F1012",
+    "accent": "#FFC71F",
+    "bg": "#F3F2ED",
+    "ink": "#191B1E"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "حملة سلامة الطريق: أسفلت وأصفر، وجملة وحدة ما تكمل.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

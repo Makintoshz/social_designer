@@ -1,0 +1,23 @@
+{
+  "name": "dafa",
+  "name_ar": "دفا",
+  "kind": "concept",
+  "colors": {
+    "primary": "#8E1B2C",
+    "primary_dark": "#5B0F1B",
+    "accent": "#F1C45B",
+    "bg": "#F5EBDD",
+    "ink": "#1E2F47"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "حملة ملابس شتوية: كل شي محيوك صوف، عنابي وكريمي وكحلي.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

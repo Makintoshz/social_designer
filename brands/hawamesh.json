@@ -1,0 +1,22 @@
+{
+  "name": "hawamesh",
+  "name_ar": "هوامش",
+  "kind": "concept",
+  "colors": {
+    "primary": "#193AE1",
+    "bg": "#EEE9DC",
+    "accent": "#EF5B39"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "ملتقى ثقافي، كولاج أوراق وكتاب مفتوح.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

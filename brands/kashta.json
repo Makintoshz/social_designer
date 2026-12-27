@@ -1,0 +1,23 @@
+{
+  "name": "kashta",
+  "name_ar": "كشتة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#1C2B4D",
+    "primary_dark": "#101A33",
+    "accent": "#FF9A3D",
+    "bg": "#F6E6CB",
+    "ink": "#1C2B4D"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "مخيمات البر: خيمة منورة ونار، والشرار يصير نجوم.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

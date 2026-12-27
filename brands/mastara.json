@@ -1,0 +1,24 @@
+{
+  "name": "mastara",
+  "name_ar": "مسطرة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#122C4D",
+    "accent": "#D8DD65",
+    "bg": "#E8F0F2"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ],
+    "decorative": [
+      "Amiri"
+    ]
+  },
+  "signature": "مسطرة: تهنئة وتعلّم، كحلي وحبر أزرق وجليدي ولمسات ذهبية حامضية، قبعة احتفالية وكتب معمارية.",
+  "handles": {},
+  "notes": "هوية افتراضية أصلية للمكتبة؛ عدّل النصوص وبيانات العميل قبل الاستخدام."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "minbar",
+  "name_ar": "منبر",
+  "kind": "concept",
+  "colors": {
+    "primary": "#252626",
+    "accent": "#F26B36",
+    "bg": "#F4DFCC"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ],
+    "decorative": [
+      "Amiri"
+    ]
+  },
+  "signature": "منبر: أغلفة بودكاست وحوارات، برتقالي دافئ وغرافيت، ميكروفون مجسم ومدارات صوتية ونوافذ مائلة.",
+  "handles": {},
+  "notes": "هوية افتراضية أصلية للمكتبة؛ عدّل النصوص وبيانات العميل قبل الاستخدام."
+}

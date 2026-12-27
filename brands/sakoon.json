@@ -1,0 +1,23 @@
+{
+  "name": "sakoon",
+  "name_ar": "سكون",
+  "kind": "concept",
+  "colors": {
+    "primary": "#465147",
+    "accent": "#C9B49B",
+    "bg": "#F8F3EB"
+  },
+  "fonts": {
+    "display": [
+      "Readex Pro",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "منتجات عناية وحجر طبيعي ومساحة عنوان عاجية.",
+  "handles": {},
+  "notes": "هوية خيالية للتصاميم التجريبية، دون معلومات تجارية أو اتصال حقيقية.",
+  "updated": "2026-10-18"
+}

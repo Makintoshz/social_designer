@@ -1,0 +1,22 @@
+{
+  "name": "hadd",
+  "name_ar": "حدّ",
+  "kind": "concept",
+  "colors": {
+    "primary": "#181B1A",
+    "accent": "#F05A2A",
+    "bg": "#F9EFDA"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "هوية حلاقة جريئة؛ مقص هندسي أصلي وأحرف عربية كبيرة.",
+  "handles": {},
+  "notes": "هوية خيالية للتصاميم التجريبية، دون معلومات تجارية أو اتصال حقيقية."
+}

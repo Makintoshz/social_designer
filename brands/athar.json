@@ -1,0 +1,21 @@
+{
+  "name": "athar",
+  "name_ar": "أثر",
+  "kind": "concept",
+  "colors": {
+    "primary": "#5E1D2D",
+    "accent": "#D8B8B6",
+    "bg": "#F4EADB"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Amiri"
+    ]
+  },
+  "signature": "بطاقات شخصية تحريرية: خمري وورق كريمي، حضور للصورة واقتباس كبير.",
+  "handles": {},
+  "notes": "هوية نموذجية للمكتبة؛ غيّر الاسم وبيانات العميل عند الاستخدام."
+}

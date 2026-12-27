@@ -1,0 +1,23 @@
+{
+  "name": "dana",
+  "name_ar": "دانة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#11263C",
+    "primary_dark": "#0A1726",
+    "accent": "#E8D3B4",
+    "bg": "#F7F2EA",
+    "ink": "#11263C"
+  },
+  "fonts": {
+    "display": [
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "لولو وذهب: محارة مفتوحة واللولوة مثل القمر فوق البحر.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

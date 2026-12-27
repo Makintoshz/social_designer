@@ -1,0 +1,23 @@
+{
+  "name": "farrara",
+  "name_ar": "فرّارة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#17697A",
+    "primary_dark": "#0E4350",
+    "accent": "#FFB627",
+    "bg": "#FFF3DE",
+    "ink": "#173C46"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "حضانة أطفال: باب خشب كبير فيه باب صغير على قد العيال، وفرّارة ورق ملونة.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

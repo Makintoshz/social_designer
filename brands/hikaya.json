@@ -1,0 +1,23 @@
+{
+  "name": "hikaya",
+  "name_ar": "حكاية",
+  "kind": "concept",
+  "colors": {
+    "primary": "#27376D",
+    "primary_dark": "#182349",
+    "accent": "#FFC552",
+    "bg": "#FFF2DE",
+    "ink": "#27376D"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "كتب أطفال: ليل كحلي ونجوم صفرا، والكتاب يصير سرير وخيمة وقارب.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

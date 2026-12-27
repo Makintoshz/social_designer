@@ -1,0 +1,18 @@
+# mac / editors
+.DS_Store
+
+# private: clients' identities and designs, your default brand, and the photos you add
+clients/
+brands/default.txt
+photos/*
+!photos/kuwait-city-night.jpg
+
+# installed or generated on each machine
+node_modules/
+__pycache__/
+*.pyc
+*.render.html
+output/.work/
+output/.trash/
+.claude/*
+!.claude/skills/

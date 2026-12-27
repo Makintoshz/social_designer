@@ -1,0 +1,22 @@
+{
+  "name": "riwaq",
+  "name_ar": "الرواق",
+  "kind": "concept",
+  "colors": {
+    "primary": "#273E50",
+    "accent": "#B69D70",
+    "bg": "#EAE5D9"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "صالون بمعالجة معمارية؛ عمود ورقي وصورة المكان وساعة مرسومة.",
+  "handles": {},
+  "notes": "هوية خيالية للتصاميم التجريبية، دون معلومات تجارية أو اتصال حقيقية."
+}

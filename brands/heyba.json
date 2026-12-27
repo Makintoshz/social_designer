@@ -1,0 +1,22 @@
+{
+  "name": "heyba",
+  "name_ar": "هيبة",
+  "kind": "concept",
+  "colors": {
+    "primary": "#141614",
+    "accent": "#C6AE7E",
+    "bg": "#F2EBDD"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "فخامة سينمائية؛ صورة حلاقة، كتابة عاجية ونحاس هادئ.",
+  "handles": {},
+  "notes": "هوية خيالية للتصاميم التجريبية، دون معلومات تجارية أو اتصال حقيقية."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "rukn",
+  "name_ar": "ركن",
+  "kind": "concept",
+  "colors": {
+    "primary": "#17181A",
+    "primary_dark": "#000000",
+    "accent": "#E4322B",
+    "bg": "#F5F5F3",
+    "ink": "#17181A"
+  },
+  "fonts": {
+    "display": [
+      "Alexandria"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "متجر أجهزة وبيت: كل شي أبيض إلا بطاقة السعر.",
+  "handles": {},
+  "notes": "هوية تجريبية للمكتبة؛ لا بيانات تجارية حقيقية."
+}

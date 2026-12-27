@@ -1,0 +1,23 @@
+{
+  "name": "leen",
+  "name_ar": "لين",
+  "kind": "concept",
+  "colors": {
+    "primary": "#49382E",
+    "accent": "#C5AA91",
+    "bg": "#F8F3EB"
+  },
+  "fonts": {
+    "display": [
+      "Readex Pro",
+      "Amiri"
+    ],
+    "text": [
+      "Readex Pro"
+    ]
+  },
+  "signature": "تموجات شعر بتصوير دافئ وعنوان عربي واسع.",
+  "handles": {},
+  "notes": "هوية خيالية للتصاميم التجريبية دون بيانات تجارية أو اتصال مفترضة.",
+  "updated": "2026-10-18"
+}

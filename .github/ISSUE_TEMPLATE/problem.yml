@@ -1,0 +1,32 @@
+name: Problem · مشكلة
+description: Something did not work, or you tried it on Windows or Linux · شي ما اشتغل، أو جربته على ويندوز أو لينكس
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you ask for, and what happened? · شنو طلبت، وشنو صار؟
+      description: Arabic or English. Add a screenshot, but no client names or phone numbers. · عربي أو إنجليزي. حط صورة للشاشة، بس بدون أسماء زباين أو أرقام تلفونات.
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Where? · وين؟
+      options:
+        - Claude Code
+        - Codex
+        - Library and editor · المكتبة والمحرر
+        - Installation · التثبيت
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System · الجهاز
+      options:
+        - macOS
+        - Windows
+        - Linux
+        - Phone · جوال
+    validations:
+      required: true
