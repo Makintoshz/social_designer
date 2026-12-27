@@ -71,7 +71,7 @@ The prices, the days or the place are all you need to write.
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -170,7 +170,7 @@ The dish, the price, the hours. It works for a job ad too.
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -256,7 +256,7 @@ Write the service and the price.
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -325,7 +325,7 @@ Write what is new, or the day, the time and the place.
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -411,7 +411,7 @@ The place, the days and the price.
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -493,7 +493,7 @@ The name of the occasion is enough. The colors and the name come from your brand
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -622,7 +622,7 @@ Paste the news, the sentence or the points.
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -708,7 +708,7 @@ One tip or one term, explained with one object.
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -764,7 +764,7 @@ Write the question that your customers always ask.
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -820,7 +820,7 @@ A habit, a tip or an hour for yourself.
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -876,7 +876,7 @@ A book, a haircut or a place at the nursery.
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -932,7 +932,7 @@ One clear sentence, and the picture says the rest.
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -992,7 +992,7 @@ Add the word “story” to your request. The words stay clear of the buttons of
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -1073,7 +1073,7 @@ Write the points in order, and every point gets its own picture.
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>
@@ -1137,7 +1137,7 @@ Say what it is for, and it takes the right size.
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>The requests, the ideas, and what you can change</b></summary>
 <br>
 <table>

@@ -70,7 +70,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -157,7 +157,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -231,7 +231,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -294,7 +294,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -368,7 +368,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -444,7 +444,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -555,7 +555,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -629,7 +629,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -679,7 +679,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -729,7 +729,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -779,7 +779,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -829,7 +829,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -883,7 +883,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -954,7 +954,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
@@ -1014,7 +1014,7 @@
 </tr>
 </table>
 
-<details dir="rtl">
+<details dir="rtl" open>
 <summary><b>الفكرة ورا كل تصميم، وشنو تقدر تغيّر فيه</b></summary>
 <br>
 <table dir="rtl">
